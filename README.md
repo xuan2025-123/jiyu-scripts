@@ -18,7 +18,7 @@
 | `4` | **卸载 TDFileFilter 驱动**：`sc stop` + `sc delete` | `卸载TDFileFilter驱动.cmd` |
 | `0` | 退出 | — |
 
-**作者：小轩轩**
+**作者：Xuan**
 
 ## 使用方式
 
