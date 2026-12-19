@@ -2,6 +2,19 @@
 
 用于管理极域电子教室学生端进程与相关驱动的 Windows 批处理脚本。
 
+## 最新版下载（按编程语言分类）
+
+下表为本仓库各产品的最新版下载直链。每个发布页都保留了历史版本，点击「发布页」可下载旧版。
+
+### 批处理（Batch / cmd）
+
+| 工具 | 最新版 | 下载 | 发布页 |
+|---|---|---|---|
+| 极域管理工具 v2.0.0 | v2.0.0 | [jiyu_manager_v2.0.0.cmd](https://github.com/xuanhhx/jiyu-scripts/releases/download/v2.0.0/jiyu_manager_v2.0.0.cmd) | [releases](https://github.com/xuanhhx/jiyu-scripts/releases) |
+| 极域脚本合集 v1.0.0 | v1.0.0 | [jiyu_scripts_v1.0.0_6scripts.zip](https://github.com/xuanhhx/jiyu-scripts/releases/download/v1.0.0/jiyu_scripts_v1.0.0_6scripts.zip) | [releases](https://github.com/xuanhhx/jiyu-scripts/releases) |
+
+> 全仓库、全语言的最新版汇总见 [weo 仓库 README](https://github.com/xuanhhx/weo#最新版下载按编程语言分类)。
+
 ## 脚本
 
 | 文件 | 说明 |
