@@ -10,7 +10,7 @@
 
 | 工具 | 最新版 | 下载 | 发布页 |
 |---|---|---|---|
-| 极域管理工具 v2.0.0 | v2.0.0 | [jiyu_manager_v2.0.0.cmd](https://github.com/xuanhhx/jiyu-scripts/releases/download/v2.0.0/jiyu_manager_v2.0.0.cmd) | [releases](https://github.com/xuanhhx/jiyu-scripts/releases) |
+| 极域管理工具 | v3.0.0 多语言版 | [jiyu_manager_v3.0.0_multilang.cmd](https://github.com/xuanhhx/jiyu-scripts/releases/download/v3.0.0/jiyu_manager_v3.0.0_multilang.cmd) | [releases](https://github.com/xuanhhx/jiyu-scripts/releases) |
 | 极域脚本合集 v1.0.0 | v1.0.0 | [jiyu_scripts_v1.0.0_6scripts.zip](https://github.com/xuanhhx/jiyu-scripts/releases/download/v1.0.0/jiyu_scripts_v1.0.0_6scripts.zip) | [releases](https://github.com/xuanhhx/jiyu-scripts/releases) |
 
 > 全仓库、全语言的最新版汇总见 [weo 仓库 README](https://github.com/xuanhhx/weo#最新版下载按编程语言分类)。
